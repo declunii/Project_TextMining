@@ -17,5 +17,5 @@ Untuk mengulang hasil yang sama, letakkan `ulasan_mentah.csv` di folder `output/
 
 ## Anggota
 - Christian Rafael Abram (24210058)
-- Inrevil Lero (242100104)
+- Inrevil Lero (24210104)
 - Deo Christanael Lumi (24210025)
