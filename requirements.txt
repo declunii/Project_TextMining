@@ -1,0 +1,8 @@
+google-play-scraper
+Sastrawi
+wordcloud
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib

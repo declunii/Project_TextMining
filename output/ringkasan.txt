@@ -1,0 +1,37 @@
+Aplikasi: DANA (id.dana)
+Data mentah: 5000
+Data bersih: 2907
+Tanggal: 2026-12-01 02:30:58 s.d. 2026-12-09 03:45:07
+Distribusi: {'positif': 1668, 'negatif': 1084, 'netral': 155}
+Rata-rata kata: 8.49
+Latih/uji: 2325/582
+      model  accuracy  f1_macro  f1_weighted  cv_f1_macro
+Naive Bayes     0.797     0.542        0.777        0.546
+        SVM     0.766     0.554        0.758        0.573
+Model terbaik: SVM
+--- Naive Bayes ---
+              precision    recall  f1-score   support
+
+     negatif      0.713     0.848     0.775       217
+      netral      0.000     0.000     0.000        31
+     positif      0.864     0.838     0.851       334
+
+    accuracy                          0.797       582
+   macro avg      0.526     0.562     0.542       582
+weighted avg      0.762     0.797     0.777       582
+
+--- SVM ---
+              precision    recall  f1-score   support
+
+     negatif      0.702     0.793     0.745       217
+      netral      0.133     0.065     0.087        31
+     positif      0.845     0.814     0.829       334
+
+    accuracy                          0.766       582
+   macro avg      0.560     0.557     0.554       582
+weighted avg      0.754     0.766     0.758       582
+
+Coherence: {2: -1.946, 3: -2.117, 4: -2.16, 5: -2.125, 6: -2.159}
+k terpilih: 2
+Topik 1 (47.0%): tidak, saldo, tiba, uang, masuk, mau, hilang, potong, transaksi, akun
+Topik 2 (53.0%): tidak, cicil, beku, bayar, padahal, malah, transaksi, guna, buka, limit
